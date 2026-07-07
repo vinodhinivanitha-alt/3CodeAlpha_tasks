@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Music Player</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎵 Advanced Music Player</h1>
+
+<div class="top-bar">
+<button onclick="toggleTheme()">🌙 Dark Mode</button>
+</div>
+
+<div class="cover">
+<img id="cover" src="images/cover1.jpg" alt="Album Cover">
+</div>
+
+<div class="song-details">
+<h2 id="title">Song 1</h2>
+<p id="artist">Artist 1</p>
+</div>
+
+<audio id="audio"></audio>
+
+<div class="progress-area">
+
+<span id="currentTime">0:00</span>
+
+<input
+type="range"
+id="progress"
+min="0"
+max="100"
+value="0">
+
+<span id="duration">0:00</span>
+
+</div>
+
+<div class="controls">
+
+<button onclick="previousSong()">
+<i class="fa-solid fa-backward"></i>
+</button>
+
+<button id="playBtn" onclick="playPause()">
+<i class="fa-solid fa-play"></i>
+</button>
+
+<button onclick="nextSong()">
+<i class="fa-solid fa-forward"></i>
+</button>
+
+</div>
+
+<div class="extra-controls">
+
+<button onclick="shuffleSongs()">
+🔀 Shuffle
+</button>
+
+<button id="repeatBtn"
+onclick="repeatSong()">
+🔁 Repeat OFF
+</button>
+
+<button id="muteBtn"
+onclick="muteSong()">
+🔇 Mute
+</button>
+
+</div>
+
+<div class="volume">
+
+<label>🔊 Volume</label>
+
+<input
+type="range"
+id="volume"
+min="0"
+max="1"
+step="0.1"
+value="1">
+
+</div>
+
+<div class="playlist">
+
+<h3>Playlist</h3>
+
+<ul>
+
+<li onclick="loadSong(0)">
+🎵 Song 1
+</li>
+
+<li onclick="loadSong(1)">
+🎵 Song 2
+</li>
+
+<li onclick="loadSong(2)">
+🎵 Song 3
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
